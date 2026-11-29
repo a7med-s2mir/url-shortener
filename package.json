@@ -1,0 +1,1 @@
+{"name":"url-shortener","version":"1.0.0","description":"Demo project: URL shortener API and page (Express, validation, tests)","main":"server.js","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=20"},"license":"MIT","dependencies":{"express":"^4.19.2"}}
