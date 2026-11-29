@@ -14,6 +14,7 @@ function validUrl(u) {
 
 function createApp() {
   const app = express();
+  app.set('trust proxy', true);
   const links = new Map();
   app.use(express.json({ limit: '5kb' }));
 
